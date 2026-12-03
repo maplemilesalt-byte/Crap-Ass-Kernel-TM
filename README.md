@@ -11,4 +11,6 @@ Because I am bored
 
 ## Compiling
 
-Still don't know, gotta see.
+```nasm
+nasm -f bin boot.asm -o boot.bin
+```
